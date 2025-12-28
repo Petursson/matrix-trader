@@ -1,0 +1,8 @@
+yfinance
+pandas
+numpy
+scikit-learn
+hmmlearn
+nltk
+requests
+python-dotenv
